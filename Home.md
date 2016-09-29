@@ -1,1 +1,1 @@
-Welcome to the hapi-sequelizejs wiki!
+[Migration guide](https://github.com/valtlfelipe/hapi-sequelizejs/wiki/Migration-guide)
